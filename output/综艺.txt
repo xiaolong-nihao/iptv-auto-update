@@ -1,19 +1,19 @@
 # 综艺频道列表
-# 更新时间: 2026-12-02 23:53:00
-# 共 33 个频道
+# 更新时间: 2026-12-04 02:51:26
+# 共 32 个频道
 #genre#
 香港喜剧大全,https://mursor.ottiptv.cc/huya/23865080
 娱乐bb机,https://mursor.ottiptv.cc/huya/29982635
 赵本山经典小品,https://mursor.ottiptv.cc/douyu/9817716
 开心麻花经典小品,https://mursor.ottiptv.cc/douyu/10153463
 宋小宝小品,https://mursor.ottiptv.cc/douyu/9817729
-3030相声小品,https://mursor.ottiptv.cc/douyu/9286868
 贾玲经典小品,https://mursor.ottiptv.cc/douyu/10419541
+3030相声小品,https://mursor.ottiptv.cc/douyu/9286868
 淮秀帮官方,https://mursor.ottiptv.cc/douyu/2519745
 秀才侃娱乐,https://mursor.ottiptv.cc/douyu/9382873
+娱乐新番,https://mursor.ottiptv.cc/douyu/9564845
 娱乐扒叔,https://mursor.ottiptv.cc/douyu/9624581
 fans圈娱乐,https://mursor.ottiptv.cc/douyu/9630581
-娱乐新番,https://mursor.ottiptv.cc/douyu/9564845
 周星驰--喜剧之王,https://mursor.ottiptv.cc/huya/30631741
 喜剧大赏,https://mursor.ottiptv.cc/huya/30631713
 �逋鞠盗�-国产喜剧,https://mursor.ottiptv.cc/yy/1382736856
@@ -33,5 +33,4 @@ fans圈娱乐,https://mursor.ottiptv.cc/douyu/9630581
 赌神 港片 喜剧,https://mursor.ottiptv.cc/yy/1355112116
 周星驰喜剧武侠恐怖好看,https://mursor.ottiptv.cc/yy/29945997
 24h 我爱我家 喜剧,https://mursor.ottiptv.cc/yy/1356212303
-《东北小品》,https://mursor.ottiptv.cc/yy/29600150
 东北小品王,https://mursor.ottiptv.cc/yy/34313906
