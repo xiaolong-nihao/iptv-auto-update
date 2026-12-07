@@ -1,9 +1,9 @@
 # 纪录片频道列表
-# 更新时间: 2026-12-06 09:53:56
+# 更新时间: 2026-12-07 10:59:00
 # 共 5 个频道
 #genre#
 正经纪录片,https://mursor.ottiptv.cc/huya/23860049
 纪录片之家字幕组,https://mursor.ottiptv.cc/douyu/8834003
 世界纪录大全,https://mursor.ottiptv.cc/douyu/9406359
-中国味道 第4季-美食纪录片,https://mursor.ottiptv.cc/yy/1382736845
 老广的味道 第3季-美食纪录片,https://mursor.ottiptv.cc/yy/1382735565
+中国味道 第4季-美食纪录片,https://mursor.ottiptv.cc/yy/1382736845
